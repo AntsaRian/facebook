@@ -1,0 +1,24 @@
+@font-face {
+    font-family: "roboto_semiBold";
+    src: url("../fonts/RobotoCondensed-SemiBold.ttf");
+}
+
+@font-face {
+    font-family: "robotoBold";
+    src: url("../fonts/RobotoCondensed-Bold.ttf");
+}
+
+@font-face {
+    font-family: "robotoRegular";
+    src: url("../fonts/RobotoCondensed-Regular.ttf");
+}
+
+@font-face {
+    font-family: "robotoLigth";
+    src: url("../fonts/RobotoCondensed-Light.ttf");
+}
+
+@font-face {
+    font-family: "robotoThin";
+    src: url("../fonts/RobotoCondensed-Thin.ttf");
+}

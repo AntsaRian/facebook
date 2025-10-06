@@ -1,0 +1,319 @@
+.main_body {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr;
+    gap: 0;
+    height: 100vh;
+}
+
+.side_bar {
+    grid-column: 1/2;
+    grid-row: 1;
+    padding-top: 100px;
+    padding-left: 20px;
+    position: fixed;
+}
+
+.side_bar a {
+    text-decoration: none;
+    color: black;
+}
+
+.side_bar img {
+    width: 30px;
+    height: 30px;
+}
+
+.side_bar div {
+    display: flex;
+    gap: 15px;
+    height: 55px;
+    align-items: center;    
+}
+
+.side_bar p {
+    font-family: "robotoRegular";
+}
+
+.publication {
+    grid-column: 2/2;
+    grid-row: 1;
+    padding-top: 100px;
+    padding-left: 120px;
+}
+
+.sur_story {
+    background-color: #e5edff;
+    width: 700px;
+    padding: 20px 30px;
+    border-radius: 20px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.242);
+    position: sticky;
+}
+
+.sur_story img {
+    width: 40px;
+    height: 40px;
+}
+
+.quoi {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.quoi_photo {
+    width: 40px;
+    height: 40px;
+    border-radius: 40px;
+}
+
+.quoi_photo img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+}
+
+.quoi input {
+    font-family: "robotoLigth";
+    font-size: 18px;
+}
+
+.quoi input {
+    border-radius: 50px;
+    background-color: rgba(0, 0, 0, 0.111);
+    border: none;
+    padding: 12px 20px;
+    width: 600px;
+
+}
+
+.sur_story_icons {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.sur_story_icons a {
+    text-decoration: none;
+    color: black;
+}
+
+.sur_story_icons div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.sur_story_icons img {
+    width: 35px;
+    height: 35px;
+}
+
+.sur_story_icons p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+}
+
+.story {
+    width: 760px;
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+
+    overflow-x: auto;   /* active le scroll horizontal */
+    overflow-y: hidden; /* empêche un scroll vertical inutile */
+    -ms-overflow-style: none;  /* IE et Edge */
+    scrollbar-width: none;     /* Firefox */
+}
+
+.story a {
+    text-decoration: none;
+    color: white;
+}
+
+.story::-webkit-scrollbar {
+    display: none;
+}
+
+.story::-webkit-scrollbar-thumb {
+    background: #ccc; 
+    border-radius: 10px;
+}
+
+.my_story {
+    width: 200px;
+    height: 400px;
+    border-radius: 20px;
+}
+
+.my_story_img {
+    height: 250px;
+}
+
+.my_story_bottom {
+    position: relative;
+    bottom: 20px;
+    background-color: #e5edff;
+    height: 80px;
+    border-radius: 0px 0px 20px 20px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.242);
+    padding-top: 30px;
+    text-align: center;
+}
+
+.my_story_bottom p {
+    font-family: "robotoLigth";
+    font-size: 19px;
+}
+
+.my_story_img img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px 20px 0px 0px;
+}
+
+.story_img {
+    width: 200px;
+    height: 330px;
+    border-radius: 20px;
+}
+
+.story_img p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    -webkit-text-stroke: 0.2px black;
+    position: relative;
+    bottom: 70px;
+    left: 20px;
+}
+
+.story_img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.my_story,
+.story_img {
+    flex: 0 0 auto; /* empêche la compression */
+}
+
+.post {
+    width: 760px;
+    min-height: 200px;     
+    border-radius: 15px;
+    background-color: rgba(1, 1, 26, 0.17);
+    padding: 20px;         
+    box-sizing: border-box; /* inclut le padding dans la largeur */
+    margin-bottom: 30px;
+    box-shadow: 0px 5px 5px rgba(8, 1, 58, 0.195);
+}
+
+.post_user {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.post_user_name {
+    font-family: "robotoBold";
+    position: relative;
+    bottom: 15px;
+}
+
+.post_user_date {
+    font-family: "robotoLigth";
+    position: relative;
+    right: 90px;
+    top: 10px;
+}
+
+.post_user_photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 40px;
+}
+
+.post_user_photo img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+}
+
+.post h5 {
+    font-family: "robotoLigth";
+    font-size: 16px;
+}
+
+.post_h5 {
+    position: relative;
+    bottom: 20px;
+}
+
+.post_img {
+    height: 500px;
+}
+
+.post_img img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.post_reaction {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.post_reaction img {
+    width: 20px;
+    height: 20px;
+}
+
+.post_reaction p {
+    position: relative;
+    left: 10px;
+    font-family: "robotoLigth";
+    font-size: 18px;
+}
+
+.post_agir {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    justify-content: center;
+}
+
+.post_agir img {
+    width: 35px;
+    height: 35px;
+}
+
+.post_agir p {
+    font-family: "roboto_semiBold";
+}
+
+.post_agir_like, .post_agir_comment, .post_agir_share {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.post_agir_like {
+    grid-column: 1/7;
+    grid-row: 1;
+}
+
+.post_agir_comment {
+    grid-column: 4/7;
+    grid-row: 1;
+}
+
+.post_agir_share {
+    grid-column: 7/7;
+    grid-row: 1;
+}
